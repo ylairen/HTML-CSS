@@ -1,0 +1,34 @@
+/* Estilização geral para o corpo da página */
+body {
+    color: aliceblue; /* Define a cor do texto como "aliceblue" (um tom claro de azul) */
+    background-color: black; /* Define a cor de fundo da página como preta */
+    font-family: Arial, Helvetica, sans-serif; /* Define a família da fonte usada no texto */
+}
+
+/* Estilização para listas não ordenadas (ul) */
+ul {
+    display: flex; /* Usa o modelo de layout flexbox para organizar os itens da lista */
+    justify-content: space-between; /* Distribui os itens igualmente, com espaço entre eles */
+    list-style-type: none; /* Remove os marcadores padrão das listas */
+    align-items: center; /* Alinha os itens verticalmente ao centro do contêiner */
+    padding: 16px; /* Adiciona um espaçamento interno de 16px ao redor da lista */
+}
+
+/* Estilização para links (a) */
+a {
+    color: aliceblue; /* Define a cor do texto dos links como "aliceblue" */
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+}
+
+/* Estilização para imagens dentro do elemento <header> */
+header img {
+    height: 150px; /* Define a altura da imagem como 150 pixels */
+    width: 150px; /* Define a largura da imagem como 150 pixels */
+    border-radius: 50%; /* Deixa a imagem com formato circular */
+    border: 5px solid green; /* Adiciona uma borda verde sólida de 5px de espessura */
+}
+
+/* Classe utilitária para centralizar elementos */
+.center {
+    text-align: center; /* Centraliza o texto ou conteúdo dentro do elemento */
+}

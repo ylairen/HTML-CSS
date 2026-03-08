@@ -1,0 +1,187 @@
+/* ---------- ESTILIZAÇÃO GERAL DO BODY ---------- */
+body {
+    padding: 0; /* Remove o preenchimento padrão do navegador */
+    margin: 0; /* Remove a margem padrão do navegador */
+    height: 100vh; /* Define a altura do body como 100% da altura da janela do navegador */
+    width: 100%; /* Ocupa toda a largura disponível */
+    background-image: url(./img/background.jpg); /* Define a imagem de fundo */
+    background-image: cover; /* ❌ Isso está errado! Provavelmente quis usar `background-size: cover;` para cobrir toda a tela com a imagem */
+    background-repeat: no-repeat; /* Impede que a imagem se repita */
+    font-family: Arial, Helvetica, sans-serif; /* Define a fonte padrão */
+}
+
+/* ---------- SOBREPOSIÇÃO ESCURA NA IMAGEM DE FUNDO ---------- */
+body::before {
+    content: ''; /* Gera um pseudo-elemento vazio */
+    background-color: rgba(0, 0, 0, 0.5); /* Camada preta semi-transparente */
+    width: 100%;
+    height: 100%;
+    position: absolute; /* Coloca o pseudo-elemento sobre a página */
+    top: 0; bottom: 0; left: 0; right: 0; /* Estica a camada para cobrir toda a área */
+}
+
+/* ---------- LOGO ---------- */
+.logo img {
+    height: 45px; /* Altura fixa da logo */
+    width: 167px; /* Largura fixa da logo */
+}
+
+/* ---------- CABEÇALHO ---------- */
+.header {
+    padding: 20px 50px; /* Espaçamento interno: 20px vertical, 50px horizontal */
+    position: relative; /* Permite uso de z-index e posicionamento relativo */
+    z-index: 10; /* Garante que fique acima do pseudo-elemento escuro */
+}
+
+/* ---------- CAIXA DE LOGIN ---------- */
+.login_body {
+    padding: 60px; /* Espaçamento interno generoso */
+    z-index: 90; /* Garante que fique acima das camadas inferiores */
+    position: relative; /* Permite que z-index funcione corretamente */
+    max-width: 450px; /* Largura máxima da caixa */
+    height: 550px; /* Altura fixa */
+    margin-left: 50%; /* Empurra o elemento para o meio da tela */
+    background-color: rgb(0, 0, 0, 0.75); /* ❌ Formato incorreto – use `rgba(0, 0, 0, 0.75)` */
+    border-radius: 10px; /* Cantos arredondados */
+    box-sizing: border-box; /* Inclui padding e borda na altura/largura total */
+    transform: translate(-50%); /* Move o elemento metade da sua largura para esquerda (centraliza) */
+}
+
+/* ---------- TÍTULO DO FORMULÁRIO ---------- */
+.login_body h2 {
+    font-size: 32px;
+    color: #fff;
+    margin-top: 0; /* Remove espaço extra acima do título */
+}
+
+/* ---------- CAMPOS DE INPUT ---------- */
+.login_body input {
+    height: 50px; /* Altura fixa */
+    width: 100%; /* Ocupa toda a largura disponível */
+    color: #fff; /* Cor do texto */
+    background-color: #333; /* Fundo escuro */
+    border: none; /* Remove a borda padrão */
+    border-radius: 5px; /* Cantos arredondados */
+    padding-left: 15px; /* Espaço interno à esquerda para o texto */
+    box-sizing: border-box; /* Inclui padding e borda no cálculo de largura */
+    outline: none; /* Remove a borda de foco padrão (azul) */
+}
+
+/* ---------- EFEITO HOVER NOS INPUTS ---------- */
+.login_body input:hover {
+    background-color: #444; /* Muda o fundo ao passar o mouse */
+}
+
+/* ---------- ESPAÇAMENTO ENTRE OS CAMPOS ---------- */
+.input_box {
+    margin-bottom: 25px; /* Espaço abaixo de cada campo */
+}
+
+/* ---------- BOTÃO DE LOGIN ---------- */
+.login_body button {
+    height: 50px;
+    width: 100%;
+    color: #fff; /* Cor do texto */
+    background-color: #e50914; /* Cor vermelha (Netflix-style) */
+    border-radius: 3px;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    margin-bottom: 10px;
+}
+
+/* ---------- EFEITO HOVER NO BOTÃO ---------- */
+.login_body button:hover {
+    background-color: #ff323c; /* Tom de vermelho mais claro */
+    cursor: pointer; /* Mostra o cursor de clique */
+}
+
+/* ---------- SUPORTE (LEMBRAR DE MIM / AJUDA) ---------- */
+.support {
+    display: flex; /* Alinha itens em linha */
+    color: #b3b3b3; /* Cor cinza clara */
+    justify-content: space-between; /* Espaço entre os elementos */
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+/* ---------- CHECKBOX DO 'LEMBRAR DE MIM' ---------- */
+.support input {
+    width: 15px;
+    height: 15px;
+}
+
+/* ---------- BLOCO DO 'LEMBRAR DE MIM' ---------- */
+.remember {
+    display: flex; /* Alinha a checkbox e o texto lado a lado */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+/* ---------- TEXTO AO LADO DO CHECKBOX ---------- */
+.remember span {
+    margin-right: 5px;
+    height: 25px;
+}
+
+/* ---------- LINKS DE AJUDA ---------- */
+.help a {
+    text-decoration: none; /* Remove sublinhado */
+    color: #737373; /* Cinza escuro */
+}
+
+.help a:hover {
+    text-decoration: underline; /* Sublinha ao passar o mouse */
+}
+
+/* ---------- LOGIN COM FACEBOOK ---------- */
+.login_facebook {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    color: #737373;
+}
+
+/* ---------- TEXTO FACEBOOK ---------- */
+.login_facebook span {
+    margin-right: 5px;
+    font-size: 13px;
+}
+
+/* ---------- LINK DO FACEBOOK ---------- */
+.login_facebook span a {
+    text-decoration: none;
+    color: #737373;
+}
+
+/* ---------- BLOCO DE CADASTRO ---------- */
+.sign_up {
+    color: #737373;
+    font-size: 16px;
+}
+
+/* ---------- LINK DE CADASTRO ---------- */
+.sign_up a {
+    color: #fff;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.sign_up a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- TERMOS E CONDIÇÕES ---------- */
+.terms {
+    color: #737373;
+    font-size: 13px;
+}
+
+/* ---------- LINKS DOS TERMOS ---------- */
+.terms a {
+    text-decoration: none;
+    color: blue;
+}
+
+.terms a:hover {
+    text-decoration: underline;
+}

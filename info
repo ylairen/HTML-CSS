@@ -1,0 +1,15 @@
+Principais propriedades do Flexbox
+
+display: flex
+flex-direction
+justify-content
+align-items
+align-content
+flex-wrap
+flex-grow
+flex-shrink
+flex-basis
+flex (atalho para grow, shrink e basis)
+order
+align-self
+gap (espaçamento entre itens)

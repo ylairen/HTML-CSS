@@ -1,0 +1,281 @@
+/* Definição de variáveis globais para cores, bordas e tamanho da fonte */
+:root {
+    --main-color: #d3ad7f; /* Cor principal (corrigido de --main--color para --main-color) */
+    --black: #13131a;       /* Cor preta para fundo e elementos */
+    --bg: #010103;          /* Cor de fundo do body */
+    --border: 0.1rem solid rgba(255, 255, 255, 0.3); /* Bordas translúcidas */
+    font-size: 10px;        /* Define a base para rem (1rem = 10px) */
+}
+
+/* Reset e estilo base para todos os elementos */
+* {
+    margin: 0;                  /* Remove margens padrão */
+    padding: 0;                 /* Remove padding padrão */
+    outline: none;              /* Remove contorno ao focar elementos */
+    border: none;               /* Remove bordas padrão */
+    text-decoration: none;      /* Remove sublinhado em links */
+    text-transform: capitalize; /* Capitaliza a primeira letra de cada palavra */
+    transition: 0.2s linear;    /* Transições suaves em propriedades */
+    font-family: "Roboto", sans-serif; /* Fonte padrão */
+}
+
+/* Estilo do corpo da página */
+body {
+    background-color: var(--bg); /* Fundo escuro */
+}
+
+/* Estilo das seções da página */
+section {
+    padding: 3rem 2rem;       /* Espaçamento interno vertical e horizontal */
+    margin: 0 auto;           /* Centraliza horizontalmente */
+    max-width: 1200px;        /* Largura máxima da seção */
+}
+
+/* Estilo do cabeçalho fixo no topo */
+header {
+    position: fixed;          /* Fixa o header no topo da página */
+    top: 0;                   /* Posiciona no topo */
+    left: 0;                  /* Alinha à esquerda */
+    right: 0;                 /* Alinha à direita */
+    z-index: 99;              /* Sobrepõe outros elementos */
+    border-bottom: var(--border); /* Borda inferior translúcida */
+    background-color: var(--black); /* Fundo preto opaco para esconder imagem atrás */
+}
+
+/* Container interno dentro do header para alinhar os itens */
+.header section {
+    display: flex;            /* Usa flexbox */
+    align-items: center;      /* Alinha verticalmente ao centro */
+    justify-content: space-between; /* Espaço entre elementos */
+    padding-top: 1.5rem;      /* Espaço superior */
+    padding-bottom: 1.5rem;   /* Espaço inferior */
+}
+
+/* Estilo dos links do menu de navegação */
+.navbar a {
+    margin: 0 1rem;           /* Espaço lateral entre os links */
+    font-size: 1.8rem;        /* Tamanho da fonte */
+    color: #fff;              /* Cor branca */
+}
+
+/* Efeito hover (quando passa o mouse) nos links do menu */
+.navbar a:hover {
+    color: var(--main-color);             /* Muda para a cor principal */
+    border-bottom: 0.1rem solid var(--main-color); /* Adiciona borda inferior */
+    padding-bottom: 0.5rem;               /* Espaço inferior para a borda */
+    font-size: 2rem;                      /* Aumenta o tamanho da fonte */
+}
+
+/* Estilo para ícones (imagens) */
+.icons img {
+    margin: 1rem;              /* Margem ao redor */
+    cursor: pointer;           /* Cursor de mãozinha para indicar clicável */
+    transition: 0.2s ease-in-out; /* Transição suave para hover */
+}
+
+/* Efeito hover nos ícones, aumentando o tamanho */
+.icons img:hover {
+    width: 40px;               /* Largura maior */
+    height: 40px;              /* Altura maior */
+}
+
+/* Estilo para botões */
+.btn {
+    background-color: var(--main-color); /* Fundo com cor principal */
+    color: #fff;                /* Texto branco */
+    padding: 1rem 3rem;         /* Espaçamento interno vertical e horizontal */
+    font-size: 1.7rem;          /* Tamanho da fonte */
+    cursor: pointer;            /* Cursor de mãozinha */
+    margin-top: 1rem;           /* Espaço superior */
+    display: inline-block;      /* Mantém o botão em linha */
+    border-radius: 0.3rem;      /* Bordas arredondadas para estilo */
+    transition: letter-spacing 0.2s ease; /* Transição para espaçamento das letras */
+}
+
+/* Efeito hover para os botões */
+.btn:hover {
+    letter-spacing: 0.1rem;     /* Espaçamento maior entre letras */
+}
+
+/* Container da seção home com imagem de fundo */
+.home-container {
+    background: url(./img/home-img.jpg) no-repeat center center/cover; /* Imagem de fundo, centralizada e coberta */
+    height: 100vh;              /* Altura da tela inteira */
+}
+
+/* Seção interna dentro do container home, usando flexbox */
+.home-container section {
+    display: flex;              /* Flexbox */
+    align-items: center;        /* Alinha verticalmente ao centro */
+    min-height: 100vh;          /* Altura mínima da tela inteira */
+}
+
+/* Conteúdo dentro do container home */
+.content {
+    max-width: 60rem;           /* Largura máxima do conteúdo */
+}
+
+/* Estilo do título principal */
+.content h3 {
+    color: #fff;                /* Cor branca */
+    font-size: 6rem;            /* Tamanho grande */
+}
+
+/* Estilo do parágrafo do conteúdo */
+.content p {
+    color: #fff;                /* Cor branca */
+    font-size: 2rem;            /* Tamanho médio */
+    font-weight: 100;           /* Fonte fina */
+    line-height: 1.8;           /* Espaçamento entre linhas */
+    padding: 1rem 0;            /* Espaço vertical */
+}
+
+/* Estilo para os títulos das seções */
+.title {
+    font-size: 5rem;            /* Tamanho do título */
+    color: var(--main-color);   /* Cor principal */
+    text-align: center;         /* Centraliza texto */
+    text-transform: uppercase;  /* Texto em maiúsculas */
+    margin-bottom: 4rem;        /* Espaço abaixo do título */
+}
+
+/* Estilo para o span dentro do título */
+.title span {
+    color: #fff;                /* Cor branca */
+    text-transform: uppercase;  /* Texto em maiúsculas */
+}
+
+/* Estilo para a seção 'about' usando flexbox */
+.about .row {
+    display: flex;              /* Flexbox para alinhar imagem e texto lado a lado */
+    align-items: center;        /* Alinha verticalmente ao centro */
+    background-color: var(--black); /* Fundo preto */
+    gap: 1.5rem;                /* Espaço entre os elementos */
+}
+
+/* Conteúdo textual dentro da seção about */
+.about .row .content {
+    padding: 2rem;              /* Espaço interno */
+}
+
+/* Título do conteúdo about */
+.about .row .content h3 {
+    font-size: 3rem;            /* Tamanho do texto */
+    color: #fff;                /* Cor branca */
+}
+
+/* Parágrafos do conteúdo about */
+.about .row .content p {
+    font-size: 1.6rem;          /* Tamanho do texto */
+    color: #fff;                /* Cor branca */
+    padding: 1rem 0;            /* Espaço acima e abaixo */
+    line-height: 1.8;           /* Espaçamento entre linhas */
+}
+
+/* Container de boxes usando grid para menu e reviews */
+.box-container {
+    display: grid;                                  /* Grid layout */
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr)); /* Colunas responsivas */
+    gap: 1.5rem;                                   /* Espaçamento entre os boxes */
+}
+
+/* Estilo de cada box do menu */
+.menu .box-container .box {
+    text-align: center;            /* Centraliza conteúdo */
+    border: var(--border);         /* Borda translúcida */
+    padding: 5rem;                 /* Espaçamento interno */
+    cursor: pointer;               /* Cursor para indicar clicável */
+    background-color: transparent; /* Fundo transparente (padrão) */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Transição suave */
+}
+
+/* Imagens dentro do box menu */
+.menu .box-container .box img {
+    height: 10rem;                 /* Altura fixa */
+}
+
+/* Título dentro do box menu */
+.menu .box-container .box h3 {
+    color: #fff;                  /* Cor branca */
+    font-size: 2rem;              /* Tamanho do texto */
+    padding: 1rem 0;              /* Espaçamento vertical */
+}
+
+/* Preço dentro do box menu */
+.menu .box-container .box .price {
+    color: #fff;                  /* Cor branca */
+    font-size: 2.5rem;            /* Tamanho maior */
+    padding: 0.5rem 0;            /* Espaçamento vertical */
+}
+
+/* Preço riscado dentro do box menu */
+.menu .box-container .box .price span {
+    font-size: 1.5rem;            /* Menor que preço principal */
+    text-decoration: line-through; /* Linha no meio */
+    font-weight: lighter;         /* Peso da fonte */
+}
+
+/* Hover para o box menu, altera fundo e cor do texto */
+.menu .box-container .box:hover {
+    background-color: #fff;       /* Fundo branco */
+}
+
+.menu .box-container .box:hover > * {
+    color: var(--black);          /* Texto preto */
+}
+
+/* Estilo para boxes na seção review */
+.review .box-container .box {
+    border: var(--border);        /* Borda translúcida */
+    text-align: center;           /* Centraliza conteúdo */
+    padding: 3rem 2rem;           /* Espaçamento interno */
+    background-color: transparent; /* Fundo transparente */
+}
+
+/* Nome do cliente na review */
+.review .box-container .box h3 {
+    color: #fff;                  /* Cor branca */
+    font-size: 2rem;              /* Tamanho do texto */
+    margin: 1rem 0;               /* Margem vertical */
+}
+
+/* Texto da avaliação */
+.review .box-container .box p {
+    font-size: 1.5rem;            /* Tamanho do texto */
+    color: #fff;                  /* Cor branca */
+    padding: 2rem 0;              /* Espaçamento vertical */
+    line-height: 1.8;             /* Espaçamento entre linhas */
+}
+
+/* Imagens de fotos dos clientes */
+.review .box-container .box .user{
+    height: 7rem;                 /* Altura fixa */
+    width: 7rem;                  /* Largura fixa */
+    border-radius: 50%;           /* Formato circular */
+}
+
+/* Estilo para a seção endereço */
+.address {
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.footer{
+    text-align: center;
+}
+
+.footer .share{
+    padding: 1rem 0;
+}
+
+.footer .share img{
+    margin:0.3rem;
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 1rem;
+}
+
+.footer .share img:hover{
+  background-color: var(--main-color);
+}
